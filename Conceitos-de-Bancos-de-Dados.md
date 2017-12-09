@@ -1,3 +1,6 @@
+
+***
+
 # 2. Conceitos de Bancos de Dados
 ## 2.1. Sistema de Gerenciamento de Banco de Dados
 O Sistema de Gerenciamento de Banco de Dados (SGBD) é um software que controla o armazenamento, as modificações, e os acessos às informações do banco de dados.
@@ -27,3 +30,5 @@ Os operadores relacionais são:
 | Diferença         | mostra todas as linhas que aparecem em apenas uma das tabelas |
 | Produto           | é o resultado obtido pela concatenação de duas tabelas. Todas as linhas da primeira tabela são concatenadas com todas as linhas da segunda tabela. |
 | Junção            | é o resultado obtido pela concatenação de duas tabelas de acordo com condições específicas. Apenas as linhas que atendem as condições estabelecidas são concatenadas. |
+
+***
