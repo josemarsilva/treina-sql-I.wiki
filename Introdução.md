@@ -25,5 +25,4 @@ Com o objetivo de simplificar e facilitar o acesso, a arquitetura escolhida para
 
 ***
 
-.right[ [próximo](02-Conceitos-de-Bancos-de-Dados) ]
-
+[próximo](02-Conceitos-de-Bancos-de-Dados)
