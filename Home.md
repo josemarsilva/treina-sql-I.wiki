@@ -5,6 +5,7 @@
 * Público alvo
 * Infraestrutura necessária
 * Pré-requisitos de instalação e configuração
+* Estrutura deste treinamento
 
 [[2. Conceitos de Bancos de Dados]]
 * Sistema de Gerenciamento de Banco de Dados
