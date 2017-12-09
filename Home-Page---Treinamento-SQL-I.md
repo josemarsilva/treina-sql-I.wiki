@@ -2,7 +2,7 @@
 
 # Índice
 * Introdução
-** Objetivo
+* 
 
 # 1. Introdução
 ## 1.1 Objetivo
