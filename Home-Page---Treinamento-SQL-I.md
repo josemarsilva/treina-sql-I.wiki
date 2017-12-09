@@ -1,3 +1,5 @@
+***
+
 # Índice
 
 * Introdução
@@ -21,7 +23,12 @@ Com o objetivo de simplificar e facilitar o acesso, a arquitetura escolhida para
 
 ## 1.4. Pré-requisitos de instalação e configuração
 * O *aluno* para atender aos pré-requisitos deve:
-  * fazer download da ferramenta SQLDeveloper da Oracle no site
-* O instrutor deve :
+  * fazer download da ferramenta SQLDeveloper da Oracle, versão compatível ao seu sistema operacional e arquitetura 32/64 bits: [SQLDeveloper](http://www.oracle.com/technetwork/developer-tools/sql-developer/downloads/sqldev-downloads-41-2592723.html)
+  * fazer download da ferramenta SQLServer Management Studio Express da Microsoft, versão 2014 e compatível ao seu sistema operacional e arquitetura 64 bits: [SSMS - SQLServer Management Studio Express](https://www.microsoft.com/pt-br/download/details.aspx?id=42299)
+  * fazer download da ferramenta pgAdmin 3 da Comunidade, versão 3 ( não baixe a versao 4) e compatível ao seu sistema operacional e arquitetura 32/64 bits: [pgAdmin III](https://www.pgadmin.org/download/)
+  * fazer download da ferramenta MySQL Workbench da Comunidade, versão 6.3 (ou superior) e compatível ao seu sistema operacional e arquitetura 32/64 bits: [MySQL Workbench](https://dev.mysql.com/downloads/workbench/)
+
+
+* O *instrutor* deve :
   * criar o ambiente RDS com banco de dados Oracle, SQLServer, PostgreSQL, MySQL e MariaDb
   * executar os scripts de inicialização de cada um dos ambientes
