@@ -2,6 +2,7 @@
 ***
 
 # 2. Conceitos de Bancos de Dados
+
 ## 2.1. Sistema de Gerenciamento de Banco de Dados
 O Sistema de Gerenciamento de Banco de Dados (SGBD) é um software que controla o armazenamento, as modificações, e os acessos às informações do banco de dados.
 
@@ -11,7 +12,7 @@ Desta forma, o SGBD isola o usuário de todos os detalhes particulares do hardwa
 
 Existem modelos alternativos para se implementar um SGBD, sendo que os mais comuns são hierárquico, rede, listas invertidas e relacional.
 
-##2.2. Banco de dados relacional
+## 2.2. Banco de dados relacional
 O modelo predominante atualmente é o relacional. Um banco de dados relacional pode ser definido como um banco de dados que aparece ao usuário como uma coleção de tabelas relacionadas, e nada além de tabelas.
 
 Os três elementos de um banco de dados relacional são:
