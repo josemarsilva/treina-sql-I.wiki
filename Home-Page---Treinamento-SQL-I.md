@@ -54,7 +54,10 @@ Os três elementos de um banco de dados relacional são:
 * colunas
 * linhas
 
-Os operadores relacionais são:
-a | a
-b | b
-c | c
+Colons can be used to align columns.
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
