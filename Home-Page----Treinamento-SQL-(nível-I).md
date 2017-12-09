@@ -1,5 +1,3 @@
-# Benvindo ao Treinamento SQL-I
-
 # Índice
 * Introdução
 * 
