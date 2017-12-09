@@ -1,17 +1,5 @@
 ***
 
-# Índice
-
-* Introdução
-  * Objetivo
-  * Público alvo
-  * Infraestrutura necessária
-  * Pré-requisitos de instalação e configuração
-* Conceitos de Bancos de Dados
-
-
-***
-
 # 1. Introdução
 
 ## 1.1. Objetivo
