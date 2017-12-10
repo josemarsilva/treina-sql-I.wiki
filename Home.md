@@ -21,7 +21,7 @@
 * Referências
 * Exercícios
 
-[[3.-Consultas-SQL]]
+[[3.-Comandos-SQL]]
 * O que é SQL
 * Instalar e configurar ferramenta que permite executar comandos SQL
 * Configurando a ferramenta para executar comandos no SGDB
