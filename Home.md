@@ -10,4 +10,14 @@
 [[2. Conceitos de Bancos de Dados]]
 * Sistema de Gerenciamento de Banco de Dados
 * Banco de dados relacional
+* Álgebra Relacional
+  * Seleção
+  * Projeção
+  * União
+  * Interseção
+  * Diferença
+  * Produto Cartesiano
+  * Junção
+* Referências
+* Exercícios
 
