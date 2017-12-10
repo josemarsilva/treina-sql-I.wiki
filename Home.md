@@ -24,8 +24,4 @@
 [[3.-Consultas-SQL]]
 * O que é SQL
 * Instalar e configurar ferramenta que permite executar comandos SQL
-* Configurando a ferramenta para executar comandos no SGDB Oracle
-* Configurando a ferramenta para executar comandos no SGDB SQLServer
-* Configurando a ferramenta para executar comandos no SGDB PostgreSQL
-* Configurando a ferramenta para executar comandos no SGDB MySQL
-
+* Configurando a ferramenta para executar comandos no SGDB
