@@ -23,7 +23,17 @@
 
 [[3.-Comandos-SQL]]
 * O que é SQL
-* Instalar e configurar ferramenta que permite executar comandos SQL
+* Instalar ferramenta que permite executar comandos SQL
 * Configurando a ferramenta para executar comandos no SGDB
+  * Configurando a ferramenta para executar comandos no SGDB
+    * Configurando SQLDeveloper para conectar no SGDB Oracle
+    * Configurando SQLServer Management Studio para conectar no SGDB SQLServer
+    * Configurando pgAdmin para conectar no SGDB PostgreSQL
+    * Configurando MySQLWorkbench para conectar no SGDB MySQL
+* Comandos básicos em SQL
+  * SELECT
+  * INSERT
+  * UPDATE
+  * DELETE
 * Referências
 * Exercícios
