@@ -75,8 +75,13 @@
 [[5. Modelo de Dados]]
 * O que é modelo de dados
 * Modelo de dados NorthWind
-* Referências
-* Exercícios
+* Ferramentas para se construir modelos de dados
+* Reconhecimento de padrões de modelos de dados
+  * Um para muitos ou nenhum
+  * Muitos para muitos
+  * Generalização e Especialização
+  * Redundância no modelo relacional por questões de performance
+  * Modelo Estrela
 
 [[6. Hands On]]
 * Referências
