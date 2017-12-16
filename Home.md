@@ -63,12 +63,6 @@
   * RIGHT JOIN
   * Referências
   * Exercícios
-* INSERT, UPDATE e DELETE
-  * INSERT
-  * UPDATE
-  * DELETE
-  * Referências
-  * Exercícios
 * GROUP BY, HAVING, EXISTS, IN subselect
   * GROUP BY
   * HAVING
