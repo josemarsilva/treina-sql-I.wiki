@@ -40,16 +40,59 @@
 
 [[4. Comandos SQL muito utilizados]]
 * SQL DISTINCT, WHERE, ORDER BY e NULL VALUES
+  * DISTINCT
+  * WHERE
+  * ORDER BY
+  * NULL VALUES
+  * Referências
+  * Exercícios
 * SQL TOP ROWNUM LIMIT MAX MIN COUNT AVG SUM
+  * TOP, ROWNUM, LIMIT
+  * MAX, MIN, COUNT, AVG e SUM
+  * Referências
+  * Exercícios
 * SQL LIKE %WILDCARDS% IN BETWEEN ALIAS
+  * LIKE %WILDCARDS%
+  * IN e BETWEEN
+  * ALIAS
+  * Referências
+  * Exercícios
 * JOIN INNER LEFT RIGHT FULL SELF
+  * INNER JOIN
+  * LEFT JOIN
+  * RIGHT JOIN
+  * Referências
+  * Exercícios
 * INSERT, UPDATE e DELETE
+  * INSERT
+  * UPDATE
+  * DELETE
+  * Referências
+  * Exercícios
 * GROUP BY, HAVING, EXISTS, IN subselect
+  * GROUP BY
+  * HAVING
+  * EXISTS
+  * IN subselect
+  * Referências
+  * Exercícios
 * SQL Functions (mais utilizadas)
+  * Referências
+  * Exercícios
 * CREATE e DROP TABLE
+  * CREATE TABLE
+  * DROP TABLE
+  * Referências
+  * Exercícios
 
 [[5. Modelo de Dados]]
+* O que é modelo de dados
+* Modelo de dados NorthWind
+* Referências
+* Exercícios
 
 [[6. Hands On]]
+* Referências
+* Exercícios
 
 [[I - Anexos]]
