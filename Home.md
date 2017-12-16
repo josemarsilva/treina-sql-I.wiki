@@ -44,35 +44,26 @@
   * WHERE
   * ORDER BY
   * NULL VALUES
-  * Referências
-  * Exercícios
 * SQL TOP ROWNUM LIMIT MAX MIN COUNT AVG SUM
   * TOP, ROWNUM, LIMIT
   * MAX, MIN, COUNT, AVG e SUM
-  * Referências
-  * Exercícios
 * SQL LIKE %WILDCARDS% IN BETWEEN ALIAS
   * LIKE %WILDCARDS%
   * IN e BETWEEN
   * ALIAS
-  * Referências
-  * Exercícios
 * JOIN INNER LEFT RIGHT FULL SELF
   * INNER JOIN
   * LEFT JOIN
   * RIGHT JOIN
-  * Referências
-  * Exercícios
 * GROUP BY, HAVING, EXISTS, IN subselect
   * GROUP BY
   * HAVING
   * EXISTS
   * IN subselect
-  * Referências
-  * Exercícios
 * SQL Functions (mais utilizadas)
-  * Referências
-  * Exercícios
+  * Diferenças entre bancos de dados
+* DATA TYPES
+  * Diferenças entre bancos de dados
 * CREATE e DROP TABLE
   * CREATE TABLE
   * DROP TABLE
