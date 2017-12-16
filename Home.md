@@ -61,14 +61,16 @@
   * EXISTS
   * IN subselect
 * SQL Functions (mais utilizadas)
-  * Diferenças entre bancos de dados
+  * Sintaxe diferentes
+  * String
+  * Number
+  * Date
+  * Conversoes
 * DATA TYPES
-  * Diferenças entre bancos de dados
+  * Sintaxe diferentes
 * CREATE e DROP TABLE
   * CREATE TABLE
   * DROP TABLE
-  * Referências
-  * Exercícios
 
 [[5. Modelo de Dados]]
 * O que é modelo de dados
