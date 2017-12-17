@@ -1,4 +1,4 @@
-# Benvindo ao Treinamento de SQL Fundamental - I
+Seja benvindo ao *treina-sql-i*: Treinamento de SQL nível I - Fundamentos
 
 ## Índice
 
