@@ -14,15 +14,16 @@ Você pode montar a infraestrutura de banco de dados local a sua máquina. Todos
 
 2. Especificação
 
-| Db Instance Identifier | Engine Option       | Master Username | Senha     |
-|------------------------|---------------------|-----------------|-----------|
-| db-treina-oracle       | Oracle              | master          | Secret123 |
-| db-treina-sqlserver    | Microsoft SQLServer | master          | Secret123 |
-| db-treina-postgres     | PostgreSQL          | master          | Secret123 |
-| db-treina-mysql        | MySql               | master          | Secret123 |
+| Db Instance Identifier | Engine Option (*)   | Master Username | Senha     | Database Name | Obs |
+|------------------------|---------------------|-----------------|-----------|---------------|-----|
+| db-treina-oracle       | Oracle              | master          | Secret123 | treinasql     |     |
+| db-treina-sqlserver    | Microsoft SQLServer | master          | Secret123 | (**)          |     |
+| db-treina-postgres     | PostgreSQL          | master          | Secret123 | treinasql     |     |
+| db-treina-mysql        | MySql               | master          | Secret123 | treinasql     |     |
 
 Observações:
 * Todos as instâncias podem ser solicitadas como
+** Database Name criado no populate
 
 2.1. Passo-a-passo
 
