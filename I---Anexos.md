@@ -32,14 +32,15 @@ Observações:
 3. Clique no botão para criar uma nova instância de banco de dados como serviço **Launch Db Instance**
 4. Escolha a **engine** do banco de dados conforme banco de dados desejado
 
-  4.1. Caso sua escolha seja *Oracle* Então
+4.1. Caso sua escolha seja **Oracle** Então
 
-  4.1.1. Clique na opção "Only enable options elegible for RDS free Usage Tier" para garantir a possibilidade de gratuidade do serviço e em seguida no botão "Next" para prosseguir
+4.1.1. Escolha a edição **Oracle Standard Edition** e clique na opção "Only enable options elegible for RDS free Usage Tier" para garantir a possibilidade de gratuidade do serviço e em seguida no botão "Next" para prosseguir
 
-  4.1.2. Configure e dispare a instância RDS de banco de dados engine Oracle com os parâmetros abaixo e em seguida clique no botão "Launch DB Instance" para criar a base
+4.1.2. Configure e dispare a instância RDS de banco de dados engine Oracle com os parâmetros abaixo e em seguida clique no botão "Launch DB Instance" para criar a base
 
 | Parametro              | Configuração                               | Obs                 |
 |------------------------|--------------------------------------------|---------------------|
+| Edition                | Oracle Standard Edition                    |                     |
 | License model          | bring-your-own-license                     |                     |
 | db-instance-class      | db.t2.micro - 1 vCPU, 1 GiB RAM            |                     |
 | db-engine-version      | oracle-se 11.2.0.4.v14                     | prefira 11 e não 12 |
@@ -55,15 +56,72 @@ Observações:
 | Backup retention period| 0 days                                     |                     |
 | Monitoring             | Disable enhanced monitoring                |                     |
 
-  4.2. Caso sua escolha seja *Microsoft SQLServer* Então
-  4.2.1. Clique na opção "Only enable options elegible for RDS free Usage Tier" para garantir a possibilidade de gratuidade do serviço e em seguida no botão "Next" para prosseguir
+4.2. Caso sua escolha seja **Microsoft SQLServer** Então
 
-  4.3. Caso sua escolha seja *PostgreSQL* Então
+4.2.1. Escolha a edição **SQLServer Express Edition** e clique na opção "Only enable options elegible for RDS free Usage Tier" para garantir a possibilidade de gratuidade do serviço e em seguida no botão "Next" para prosseguir
 
-  4.3.1. Clique na opção "Only enable options elegible for RDS free Usage Tier" para garantir a possibilidade de gratuidade do serviço e em seguida no botão "Next" para prosseguir
+4.2.2. Configure e dispare a instância RDS de banco de dados engine SQLServer com os parâmetros abaixo e em seguida clique no botão "Launch DB Instance" para criar a base
 
-  4.4. Caso sua escolha seja *MySQL* Então
-      4.4.1. Clique na opção "Only enable options elegible for RDS free Usage Tier" para garantir a possibilidade de gratuidade do serviço e em seguida no botão "Next" para prosseguir
+| Parametro              | Configuração                               | Obs                     |
+|------------------------|--------------------------------------------|-------------------------|
+| Edition                | SQLServer Express Edition                  |                         |
+| License model          | license-included                           |                         |
+| db-engine-version      | SQL Server 2014 12.00.xx                   | prefira 2014 e não 2016 |
+| db-instance-class      | db.t2.micro - 1 vCPU, 1 GiB RAM            |                         |
+| DB Instance Identifier | dbtreina-sqlserver                         |                         |
+| Master Username        | master                                     |                         |
+| Master Password        | Secret123                                  |                         |
+| Public accessibility   | Yes                                        |                         |
+| Database Port          | 1433                                       |                         |
+| Option Group           | default:sqlserver-ex-13-00                 |                         |
+| Backup retention period| 0 days                                     |                         |
+| Monitoring             | Disable enhanced monitoring                |                         |
+
+
+4.3. Caso sua escolha seja **PostgreSQL** Então
+
+4.3.1. Escolha a edição **PostgreSQL** e clique na opção "Only enable options elegible for RDS free Usage Tier" para garantir a possibilidade de gratuidade do serviço e em seguida no botão "Next" para prosseguir
+
+4.3.2. Configure e dispare a instância RDS de banco de dados engine PostgreSQL com os parâmetros abaixo e em seguida clique no botão "Launch DB Instance" para criar a base
+
+| Parametro              | Configuração                               | Obs                     |
+|------------------------|--------------------------------------------|-------------------------|
+| License model          | license-included                           |                         |
+| db-engine-version      | PostgreSQL 9.5.9-R1                        | prefira 9.5             |
+| db-instance-class      | db.t2.micro - 1 vCPU, 1 GiB RAM            |                         |
+| DB Instance Identifier | dbtreina-postgresql                        |                         |
+| Master Username        | master                                     |                         |
+| Master Password        | Secret123                                  |                         |
+| Public accessibility   | Yes                                        |                         |
+| Database Name          | dbtreina                                   |                         |
+| Database Port          | 1433                                       |                         |
+| Option Group           | default:sqlserver-ex-13-00                 |                         |
+| Backup retention period| 0 days                                     |                         |
+| Monitoring             | Disable enhanced monitoring                |                         |
+
+
+4.4. Caso sua escolha seja **MySQL** Então
+
+4.4.1. Escolha a edição **MySQL** e clique na opção "Only enable options elegible for RDS free Usage Tier" para garantir a possibilidade de gratuidade do serviço e em seguida no botão "Next" para prosseguir
+
+4.4.2. Configure e dispare a instância RDS de banco de dados engine MySQL com os parâmetros abaixo e em seguida clique no botão "Launch DB Instance" para criar a base
+
+| Parametro              | Configuração                               | Obs                     |
+|------------------------|--------------------------------------------|-------------------------|
+| License model          | general-public-licence                     |                         |
+| db-engine-version      | mysql 5.6.37                               | prefira acima de 5.5    |
+| db-instance-class      | db.t2.micro - 1 vCPU, 1 GiB RAM            |                         |
+| DB Instance Identifier | dbtreina-mysql                             |                         |
+| Master Username        | master                                     |                         |
+| Master Password        | Secret123                                  |                         |
+| Public accessibility   | Yes                                        |                         |
+| Database Name          | dbtreina                                   |                         |
+| Database Port          | 3306                                       |                         |
+| Option Group           | default:mysql-5-6                          |                         |
+| IAM DB Authentication  | Disable                                    |                         |
+| Backup retention period| 0 days                                     |                         |
+| Monitoring             | Disable enhanced monitoring                |                         |
+
 
 
 ***
