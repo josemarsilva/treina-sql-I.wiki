@@ -14,16 +14,20 @@ Você pode montar a infraestrutura de banco de dados local a sua máquina. Todos
 
 2. Especificação
 
-| Db Instance Identifier | Engine Option (*)   | Master Username | Senha     | Database Name | Obs |
-|------------------------|---------------------|-----------------|-----------|---------------|-----|
-| db-treina-oracle       | Oracle              | master          | Secret123 | treinasql     |     |
-| db-treina-sqlserver    | Microsoft SQLServer | master          | Secret123 | (**)          |     |
-| db-treina-postgres     | PostgreSQL          | master          | Secret123 | treinasql     |     |
-| db-treina-mysql        | MySql               | master          | Secret123 | treinasql     |     |
+| Db Instance Identifier | Db Engine Option (*)                  | Master Username | Senha     | Database Name | Obs |
+|------------------------|---------------------------------------|-----------------|-----------|---------------|-----|
+| db-treina-oracle       | Oracle 11.2.x                         | master          | Secret123 | treinasql     |     |
+| db-treina-sqlserver    | Microsoft SQLServer Express 2014.12.x | master          | Secret123 | (**)          |     |
+| db-treina-postgres     | PostgreSQL 9.5.x                      | master          | Secret123 | treinasql     |     |
+| db-treina-mysql        | MySql 5.6.x                           | master          | Secret123 | treinasql     |     |
 
 Observações:
-* Todos as instâncias podem ser solicitadas como
-** Database Name criado no populate
+
+(*) Todos as instâncias podem ser solicitadas como elegívei a RDS free use
+
+(**) Database Name criado no populate
+
+
 
 2.1. Passo-a-passo
 
@@ -51,7 +55,7 @@ Observações:
 | Public accessibility   | Yes                                        |                     |
 | Database Name          | treinasql                                  |                     |
 | Database Port          | 1521                                       |                     |
-| Database Name          | treinasql                                  |                     |
+| Database Name          | ORCL                                       |                     |
 | Option Group           | default:oracle-se-11-2                     |                     |
 | Character set name     | AL32UTF8                                   |                     |
 | Backup retention period| 0 days                                     |                     |
@@ -122,6 +126,7 @@ Observações:
 | IAM DB Authentication  | Disable                                    |                         |
 | Backup retention period| 0 days                                     |                         |
 | Monitoring             | Disable enhanced monitoring                |                         |
+
 
 
 
