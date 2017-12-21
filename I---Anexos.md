@@ -138,14 +138,17 @@ Observações:
 
 2.2. SQLServer
 
+* Faça o download do arquivo [[https://github.com/josemarsilva/treina-sql-I/blob/master/sql/SQL%20Server%20NorthwindDB.sql]]
 * abra o "SSMS: SQLServer Management Studio"
 * Na caixa de diálogo de conexão informe nos campos as seguintes informações:
   * Nome do Sevidor: a informação de "Connect EndPoint" obtida na página de detalhamento da instância RDS de banco de dados SQLServer que você criou, algo parecido com **dbtreina-sqlserver.cfjmox99qzpa.us-east-1.rds.amazonaws.com**
   * Autenticação: **Autenticação do SQLServer**
   * Logon: **master**
   * Password: **Secret123**
-* a
-
+* Na opção de menu suspenso **Arquivo >> Abrir >> Arquivo ..." localize o arquivo **SQL Server NorthwindDB.sql** que você fez download e abra-o
+* Na opção de menu suspenso **Consulta >> Executar** ou na tecla **F5**
+* Aguarde a execução do script: no rodapé da janela vai aparecer o status *"Executando consulta"*. O script estará concluído quando aparecer o status *"Consulta executada com êxito"*
+* Para conferir as tabelas criadas clique nos ícones para expandir as informações até chegar nas tabelas do banco de dados. A sequencia de ícones a serem clicados é: a) Banco de Dados; b) NorthWind; c) Tabelas. Você deverá ver as tabelas do treinamento: Categories, Customers, etc.
 
 
 
