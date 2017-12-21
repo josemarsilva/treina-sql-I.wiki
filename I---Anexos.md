@@ -140,11 +140,11 @@ Observações:
 
 * abra o "SSMS: SQLServer Management Studio"
 * Na caixa de diálogo de conexão informe nos campos as seguintes informações:
-  * *Nome do Sevidor*: a informação de "Connect EndPoint" obtida na página de detalhamento da instância RDS de banco de dados SQLServer que você criou: *dbtreina-sqlserver.cfjmox99qzpa.us-east-1.rds.amazonaws.com*
-  * Autenticação: *Autenticação do SQLServer*
-  * Logon: *master*
-  * Password: *Secret123*
-
+  * Nome do Sevidor: a informação de "Connect EndPoint" obtida na página de detalhamento da instância RDS de banco de dados SQLServer que você criou, algo parecido com **dbtreina-sqlserver.cfjmox99qzpa.us-east-1.rds.amazonaws.com**
+  * Autenticação: **Autenticação do SQLServer**
+  * Logon: **master**
+  * Password: **Secret123**
+* a
 
 
 
