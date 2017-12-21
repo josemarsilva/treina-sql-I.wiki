@@ -1,6 +1,6 @@
 # I - Anexos
 
-## I.1. Infraestrutura banco de dados como serviço no AWS Amazon RDS
+## Anexo I-1. Infraestrutura banco de dados como serviço no AWS Amazon RDS
 
 1. Requisitos
 Serão necessários a disponibilização de 4 bancos de dados como serviço da Amazon RDS. Para tal você precisa de uma conta na Amazon. Pode até contratar os serviços "elegíveis a gratuidade" em uma região com mais chances de gratuidade, mas fique ciente que pode haver custos. 
@@ -126,6 +126,25 @@ Observações:
 | IAM DB Authentication  | Disable                                    |                         |
 | Backup retention period| 0 days                                     |                         |
 | Monitoring             | Disable enhanced monitoring                |                         |
+
+
+## Anexo I-2. Populando os bancos de dados de treinamento com informações
+
+1. Requisitos
+* Infraestrutura do Anexo I-1 concluída
+* Configuração das VPC feitas corretamente
+
+2. Passo-a-passo
+
+2.2. SQLServer
+
+* abra o "SSMS: SQLServer Management Studio"
+* Na caixa de diálogo de conexão informe nos campos as seguintes informações:
+  * *Nome do Sevidor*: a informação de "Connect EndPoint" obtida na página de detalhamento da instância RDS de banco de dados SQLServer que você criou: *dbtreina-sqlserver.cfjmox99qzpa.us-east-1.rds.amazonaws.com*
+  * Autenticação: *Autenticação do SQLServer*
+  * Logon: *master*
+  * Password: *Secret123*
+
 
 
 
