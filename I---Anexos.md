@@ -170,13 +170,19 @@ Observações:
 * Faça o download do arquivo [[https://github.com/josemarsilva/treina-sql-I/blob/master/sql/PostgreSQL%20NorthwindDB.sql]]
 * abra o "pgAdmin"
 * Na caixa de diálogo de conexão informe nos campos as seguintes informações:
-  * Nome do Sevidor: a informação de "Connect EndPoint" obtida na página de detalhamento da instância RDS de banco de dados SQLServer que você criou, algo parecido com **dbtreina-sqlserver.cfjmox99qzpa.us-east-1.rds.amazonaws.com**
-  * Autenticação: **Autenticação do SQLServer**
+  * Nome do Sevidor: a informação de "Connect EndPoint" obtida na página de detalhamento da instância RDS de banco de dados SQLServer que você criou, algo parecido com **db-treina-postgres.cfjmox99qzpa.us-east-1.rds.amazonaws.com**
   * Logon: **master**
   * Password: **Secret123**
-* Na opção de menu suspenso **Arquivo >> Abrir >> Arquivo ..." localize o arquivo **SQL Server NorthwindDB.sql** que você fez download e abra-o
-* Na opção de menu suspenso **Consulta >> Executar** ou na tecla **F5**
-* Aguarde a execução do script: no rodapé da janela vai aparecer o status *"Executando consulta"*. O script estará concluído quando aparecer o status *"Consulta executada com êxito"*
+  * Database: **postgres**
+* Execute o comando de criação da base de dados 
+
+```sql
+CREATE DATABASE dbtreina;
+```
+
+* Na opção de menu suspenso **Arquivo >> Abrir >> Arquivo ..." localize o arquivo **PostgreSQL NorthwindDB.sql** que você fez download e abra-o
+* Na opção de menu suspenso **Execute PG Script**
+* Aguarde a execução do script
 * Para conferir as tabelas criadas clique nos ícones para expandir as informações até chegar nas tabelas do banco de dados. A sequencia de ícones a serem clicados é: a) Banco de Dados; b) NorthWind; c) Tabelas. Você deverá ver as tabelas do treinamento: Categories, Customers, etc.
 
 
